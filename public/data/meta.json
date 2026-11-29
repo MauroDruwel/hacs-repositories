@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-11-28T11:21:08.321Z",
-  "totalCount": 7620,
+  "updatedAt": "2026-11-29T11:25:30.027Z",
+  "totalCount": 7681,
   "categories": [
     {
       "key": "integration",
       "name": "Integration",
-      "count": 6065
+      "count": 6113
     },
     {
       "key": "plugin",
       "name": "Plugin",
-      "count": 1352
+      "count": 1365
     },
     {
       "key": "appdaemon",

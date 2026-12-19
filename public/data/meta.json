@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-18T09:08:37.739Z",
-  "totalCount": 8350,
+  "updatedAt": "2026-12-19T08:55:25.730Z",
+  "totalCount": 8368,
   "categories": [
     {
       "key": "integration",
       "name": "Integration",
-      "count": 6672
+      "count": 6690
     },
     {
       "key": "plugin",
